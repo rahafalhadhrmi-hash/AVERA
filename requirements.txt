@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+altair
+anthropic
+python-dotenv
+PyMuPDF
+Pillow
+matplotlib
+reportlab

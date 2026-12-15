@@ -1,0 +1,42 @@
+
+# DroneTrace development datasets
+/Datasets testing/
+/drone_temparing_dataset_v2/
+
+# Generated forensic evidence and reports
+/cases/
+/reports/
+/benchmark_final/
+
+# Development experiments and temporary results
+/experiments/
+/_cleanup_quarantine/
+
+# Generated benchmark outputs
+/tamper_benchmark_results.csv
+/comm_benchmark_results.csv
+
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS metadata
+.DS_Store
+._*
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+*.bak
+
+# Development backups and extracted images
+*.bak_*
+/embedded1.jpg
+/embedded2.jpg

@@ -1,0 +1,14 @@
+{
+  "total_tests": 200,
+  "TP_rejected_invalid": 137,
+  "FP_rejected_valid": 0,
+  "TN_accepted_valid": 25,
+  "FN_accepted_invalid": 38,
+  "accuracy": 0.81,
+  "error_detection_precision": 1.0,
+  "error_detection_recall": 0.7828571428571428,
+  "f1": 0.8782051282051281,
+  "valid_acceptance_rate": 1.0,
+  "invalid_acceptance_rate": 0.21714285714285714,
+  "source_unchanged": true
+}

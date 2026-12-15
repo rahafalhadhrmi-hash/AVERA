@@ -1,0 +1,19 @@
+{
+  "flights": 720,
+  "tp": 656,
+  "tn": 64,
+  "fp": 0,
+  "fn": 0,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "fpr": 0.0,
+  "application_source_unchanged": true,
+  "active_processor": "/Volumes/KIOXIA/AVERA/core/evidence_processor.py",
+  "ai_triage": "off",
+  "dataset_type": "development",
+  "prediction_lock_sha256": "e5cdd38d44c3a794c5984dd60980beaa0e7632f2b3f484ab4353ac1a31af4988",
+  "adapter_assessment_missing_count": 0,
+  "elapsed_seconds": 100.79150795936584
+}

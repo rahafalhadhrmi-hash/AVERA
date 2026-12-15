@@ -1,0 +1,30 @@
+{
+  "evaluation_type": "development_data_reproduction",
+  "detector_sha256": "36f0321be3c926f2226688e34bcb72feb279d00aef38cec705288e77f54c660d",
+  "pipeline_sha256": "02581143781f9fa2ef65d296e3dee04f0626feed58aab71f30fdab5cbfbfd86b",
+  "runtime_path_correction": true,
+  "historical_metrics": {
+    "tp": 656,
+    "fp": 0,
+    "tn": 64,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0
+  },
+  "reproduced_metrics": {
+    "tp": 656,
+    "fp": 0,
+    "tn": 64,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0
+  },
+  "detector_unchanged": true,
+  "pipeline_source_unchanged": true
+}

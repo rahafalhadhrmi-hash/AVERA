@@ -1,0 +1,52 @@
+{
+  "method_version": "AVERA Communication Analyzer v3 (experimental)",
+  "analyzer_sha256": "814f729ac01ff28b4ddcdfcedd3a4828dcab5f73b79aea5b7409dddf4ba2540b",
+  "evaluation_type": "development_data_benchmark",
+  "scored_rules": [
+    "flag_comm_time_backwards",
+    "flag_comm_time_large_gap",
+    "flag_comm_latency_spike",
+    "flag_comm_packet_burst",
+    "flag_comm_rssi_discontinuity",
+    "flag_comm_gps_jump",
+    "flag_comm_replay_pattern",
+    "flag_comm_rssi_sustained_low",
+    "flag_comm_gps_excursion"
+  ],
+  "excluded_context_flag": "flag_comm_replay_suspected_continuation",
+  "historical_metrics": {
+    "tp": 1381,
+    "fp": 15,
+    "tn": 46982,
+    "fn": 1622,
+    "accuracy": 0.96726,
+    "precision": 0.9892550143266475,
+    "recall": 0.4598734598734599,
+    "f1": 0.6278699704478291,
+    "fpr": 0.0003191693086792774,
+    "true_attack_events": 29,
+    "detected_attack_events": 29,
+    "event_recall": 1.0,
+    "predicted_events": 42,
+    "overlapping_predicted_events": 32,
+    "event_precision": 0.7619047619047619
+  },
+  "final_metrics": {
+    "tp": 2674,
+    "fp": 15,
+    "tn": 46982,
+    "fn": 329,
+    "accuracy": 0.99312,
+    "precision": 0.9944217181108219,
+    "recall": 0.8904428904428905,
+    "f1": 0.9395643007730149,
+    "fpr": 0.0003191693086792774,
+    "true_attack_events": 29,
+    "detected_attack_events": 29,
+    "event_recall": 1.0,
+    "predicted_events": 29,
+    "overlapping_predicted_events": 29,
+    "event_precision": 1.0
+  },
+  "detector_unchanged": true
+}

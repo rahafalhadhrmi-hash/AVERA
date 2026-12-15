@@ -1,0 +1,30 @@
+{
+  "tamper": {
+    "tp": 656,
+    "fp": 0,
+    "tn": 64,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0
+  },
+  "communication": {
+    "tp": 1381,
+    "fp": 15,
+    "tn": 46982,
+    "fn": 1622,
+    "accuracy": 0.96726,
+    "precision": 0.9892550143266475,
+    "recall": 0.4598734598734599,
+    "f1": 0.6278699704478291,
+    "fpr": 0.0003191693086792774,
+    "true_attack_events": 29,
+    "detected_attack_events": 29,
+    "event_recall": 1.0,
+    "predicted_events": 42,
+    "overlapping_predicted_events": 32,
+    "event_precision": 0.7619047619047619
+  }
+}
